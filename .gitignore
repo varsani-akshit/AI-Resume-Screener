@@ -1,0 +1,45 @@
+# Secrets — never commit
+credentials.json
+gmail_token.pickle
+*.pickle
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+ENV/
+
+# Local data & caches
+screener_candidates.db
+cryptique_candidates.db
+*.db-journal
+hf_cache/
+tmp/
+tmp_hf/
+tribev2_cache/
+tribev2_weights/
+live_state/
+
+# Exports (optional — remove lines below if you want to track exports)
+screener_results.csv
+screener_candidates_ranked.*
+*_results.csv
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

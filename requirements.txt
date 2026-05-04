@@ -1,0 +1,26 @@
+# AI Resume Screener dependencies
+
+# Gmail API
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.108.0
+
+# PDF extraction
+PyPDF2==3.0.1
+
+# HTTP requests (for Ollama)
+requests==2.32.0
+
+# Data processing (optional but recommended)
+pandas
+numpy
+
+# TRIBE / Transformers: lowers peak RAM during large model load (Windows page file / WinError 1455)
+accelerate>=0.26.0
+
+# Live brain visualizer + summaries / plots
+matplotlib
+PyQt6
+
+# Cortical mesh plots (optional; live_brain_view falls back if missing)
+nilearn
